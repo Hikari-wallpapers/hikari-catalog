@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-19",
+  "items": [
+    {
+      "id": "shader-aurora",
+      "name": "Aurora Borealis",
+      "category": "Природа",
+      "tags": ["Шейдер", "Северное сияние", "120fps", "Тёмные"],
+      "previewURLString": null,
+      "videoURLString": "hikari://builtin/aurora",
+      "resolution": "Metal 120fps",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#12384A",
+      "author": "Hikari Team"
+    },
+    {
+      "id": "shader-liquid",
+      "name": "Liquid Silk Gradient",
+      "category": "Абстракция",
+      "tags": ["Шейдер", "Градиент", "120fps"],
+      "previewURLString": null,
+      "videoURLString": "hikari://builtin/liquid",
+      "resolution": "Metal 120fps",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#2F1B52",
+      "author": "Hikari Team"
+    },
+    {
+      "id": "shader-starfield",
+      "name": "Deep Space Starfield",
+      "category": "Космос",
+      "tags": ["Шейдер", "Космос", "Тёмные"],
+      "previewURLString": null,
+      "videoURLString": "hikari://builtin/starfield",
+      "resolution": "Metal 120fps",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#080B18",
+      "author": "Hikari Team"
+    },
+    {
+      "id": "shader-nebula",
+      "name": "Nebula Drift",
+      "category": "Космос",
+      "tags": ["Шейдер", "Неон", "Космос"],
+      "previewURLString": null,
+      "videoURLString": "hikari://builtin/nebula",
+      "resolution": "Metal 120fps",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#2B1055",
+      "author": "Hikari Team"
+    },
+    {
+      "id": "shader-rain",
+      "name": "Rain on Glass",
+      "category": "Природа",
+      "tags": ["Шейдер", "Дождь", "Уют", "120fps"],
+      "previewURLString": null,
+      "videoURLString": "hikari://builtin/rain",
+      "resolution": "Metal 120fps",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#162433",
+      "author": "Hikari Team"
+    },
+    {
+      "id": "shader-caustics",
+      "name": "Ocean Caustics",
+      "category": "Природа",
+      "tags": ["Шейдер", "Вода", "120fps"],
+      "previewURLString": null,
+      "videoURLString": "hikari://builtin/caustics",
+      "resolution": "Metal 120fps",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#0A3A52",
+      "author": "Hikari Team"
+    },
+    {
+      "id": "shader-fireflies",
+      "name": "Midnight Fireflies",
+      "category": "Природа",
+      "tags": ["Шейдер", "Ночь", "Тёмные"],
+      "previewURLString": null,
+      "videoURLString": "hikari://builtin/fireflies",
+      "resolution": "Metal 120fps",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#0F1D1A",
+      "author": "Hikari Team"
+    },
+    {
+      "id": "shader-cybergrid",
+      "name": "Retro Cyber Grid",
+      "category": "Киберпанк",
+      "tags": ["Шейдер", "Неон", "120fps"],
+      "previewURLString": null,
+      "videoURLString": "hikari://builtin/cybergrid",
+      "resolution": "Metal 120fps",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#1E0B36",
+      "author": "Hikari Team"
+    },
+    {
+      "id": "shader-waves",
+      "name": "Minimal Waves",
+      "category": "Минимализм",
+      "tags": ["Шейдер", "Минимализм", "120fps"],
+      "previewURLString": null,
+      "videoURLString": "hikari://builtin/waves",
+      "resolution": "Metal 120fps",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#1C2541",
+      "author": "Hikari Team"
+    }
+  ]
+}
