@@ -183,6 +183,58 @@
       "license": "MIT",
       "dominantHex": "#241118",
       "author": "Hikari Community"
+    },
+    {
+      "id": "community-black-hole",
+      "name": "Black Hole (.metal)",
+      "category": "Космос",
+      "tags": ["Metal", "Community", "Космос"],
+      "previewURLString": null,
+      "videoURLString": "https://raw.githubusercontent.com/Hikari-wallpapers/hikari-catalog/main/shaders/black_hole.metal",
+      "resolution": "Metal Custom",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#08060F",
+      "author": "Hikari Community"
+    },
+    {
+      "id": "community-liquid-gold",
+      "name": "Liquid Gold (.metal)",
+      "category": "Абстракция",
+      "tags": ["Metal", "Community", "Премиум"],
+      "previewURLString": null,
+      "videoURLString": "https://raw.githubusercontent.com/Hikari-wallpapers/hikari-catalog/main/shaders/liquid_gold.metal",
+      "resolution": "Metal Custom",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#2E1C06",
+      "author": "Hikari Community"
+    },
+    {
+      "id": "community-polar-radar",
+      "name": "Polar Radar (.metal)",
+      "category": "Минимализм",
+      "tags": ["Metal", "Community", "Минимализм"],
+      "previewURLString": null,
+      "videoURLString": "https://raw.githubusercontent.com/Hikari-wallpapers/hikari-catalog/main/shaders/polar_radar.metal",
+      "resolution": "Metal Custom",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#081C1C",
+      "author": "Hikari Community"
+    },
+    {
+      "id": "community-aurora-forest",
+      "name": "Aurora Forest (.metal)",
+      "category": "Природа",
+      "tags": ["Metal", "Community", "Северное сияние"],
+      "previewURLString": null,
+      "videoURLString": "https://raw.githubusercontent.com/Hikari-wallpapers/hikari-catalog/main/shaders/aurora_forest.metal",
+      "resolution": "Metal Custom",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#0B1E28",
+      "author": "Hikari Community"
     }
   ]
 }
