@@ -118,6 +118,71 @@
       "license": "MIT",
       "dominantHex": "#1C2541",
       "author": "Hikari Team"
+    },
+    {
+      "id": "community-sunset-pulse",
+      "name": "Sunset Pulse (.metal)",
+      "category": "Абстракция",
+      "tags": ["Metal", "Community", "Закат"],
+      "previewURLString": null,
+      "videoURLString": "https://raw.githubusercontent.com/Hikari-wallpapers/hikari-catalog/main/shaders/sunset_pulse.metal",
+      "resolution": "Metal Custom",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#2C1654",
+      "author": "Hikari Community"
+    },
+    {
+      "id": "community-prism-waves",
+      "name": "Prism Waves (.metal)",
+      "category": "Абстракция",
+      "tags": ["Metal", "Community", "Неон"],
+      "previewURLString": null,
+      "videoURLString": "https://raw.githubusercontent.com/Hikari-wallpapers/hikari-catalog/main/shaders/prism_waves.metal",
+      "resolution": "Metal Custom",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#131C3A",
+      "author": "Hikari Community"
+    },
+    {
+      "id": "community-matrix-rain",
+      "name": "Matrix Rain (.metal)",
+      "category": "Киберпанк",
+      "tags": ["Metal", "Community", "Киберпанк"],
+      "previewURLString": null,
+      "videoURLString": "https://raw.githubusercontent.com/Hikari-wallpapers/hikari-catalog/main/shaders/matrix_rain.metal",
+      "resolution": "Metal Custom",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#081C15",
+      "author": "Hikari Community"
+    },
+    {
+      "id": "community-orbital-rings",
+      "name": "Orbital Rings (.metal)",
+      "category": "Минимализм",
+      "tags": ["Metal", "Community", "Минимализм"],
+      "previewURLString": null,
+      "videoURLString": "https://raw.githubusercontent.com/Hikari-wallpapers/hikari-catalog/main/shaders/orbital_rings.metal",
+      "resolution": "Metal Custom",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#101828",
+      "author": "Hikari Community"
+    },
+    {
+      "id": "community-northern-ember",
+      "name": "Northern Ember (.metal)",
+      "category": "Природа",
+      "tags": ["Metal", "Community", "Уют"],
+      "previewURLString": null,
+      "videoURLString": "https://raw.githubusercontent.com/Hikari-wallpapers/hikari-catalog/main/shaders/northern_ember.metal",
+      "resolution": "Metal Custom",
+      "fileSizeBytes": null,
+      "license": "MIT",
+      "dominantHex": "#241118",
+      "author": "Hikari Community"
     }
   ]
 }
