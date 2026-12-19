@@ -1,13 +1,13 @@
 # hikari-catalog
 
-Open-source community wallpaper catalog manifest for **[Hikari](https://github.com/OsmanMuspaev/Hikari)** (macOS live wallpaper engine).
+Open-source community wallpaper catalog manifest for **[Hikari](https://github.com/Hikari-wallpapers/hikari-macos)** (macOS live wallpaper engine).
 
 ## Usage in Hikari
 
 Paste the raw URL of `catalog.json` (or your GitHub Pages mirror) into **Hikari → Discover → JSON catalog URL**:
 
 ```
-https://raw.githubusercontent.com/OsmanMuspaev/hikari-catalog/main/catalog.json
+https://raw.githubusercontent.com/Hikari-wallpapers/hikari-catalog/main/catalog.json
 ```
 
 ## Contributing a Wallpaper
